@@ -165,7 +165,7 @@ public class ConsumerController {
             return ResponseEntity.ok().build();
         }
     }
-
+    //End point of delete
     @DeleteMapping("/cart")
     public ResponseEntity<Object> deleteCart(@AuthenticationPrincipal UserDetails details,
             @RequestBody Product product) {
